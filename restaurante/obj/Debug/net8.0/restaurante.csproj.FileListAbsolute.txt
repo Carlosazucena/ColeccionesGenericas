@@ -1,0 +1,14 @@
+C:\Users\MINEDUCYT\source\repos\restaurante\restaurante\bin\Debug\net8.0\restaurante.exe
+C:\Users\MINEDUCYT\source\repos\restaurante\restaurante\bin\Debug\net8.0\restaurante.deps.json
+C:\Users\MINEDUCYT\source\repos\restaurante\restaurante\bin\Debug\net8.0\restaurante.runtimeconfig.json
+C:\Users\MINEDUCYT\source\repos\restaurante\restaurante\bin\Debug\net8.0\restaurante.dll
+C:\Users\MINEDUCYT\source\repos\restaurante\restaurante\bin\Debug\net8.0\restaurante.pdb
+C:\Users\MINEDUCYT\source\repos\restaurante\restaurante\obj\Debug\net8.0\restaurante.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MINEDUCYT\source\repos\restaurante\restaurante\obj\Debug\net8.0\restaurante.AssemblyInfoInputs.cache
+C:\Users\MINEDUCYT\source\repos\restaurante\restaurante\obj\Debug\net8.0\restaurante.AssemblyInfo.cs
+C:\Users\MINEDUCYT\source\repos\restaurante\restaurante\obj\Debug\net8.0\restaurante.csproj.CoreCompileInputs.cache
+C:\Users\MINEDUCYT\source\repos\restaurante\restaurante\obj\Debug\net8.0\restaurante.dll
+C:\Users\MINEDUCYT\source\repos\restaurante\restaurante\obj\Debug\net8.0\refint\restaurante.dll
+C:\Users\MINEDUCYT\source\repos\restaurante\restaurante\obj\Debug\net8.0\restaurante.pdb
+C:\Users\MINEDUCYT\source\repos\restaurante\restaurante\obj\Debug\net8.0\restaurante.genruntimeconfig.cache
+C:\Users\MINEDUCYT\source\repos\restaurante\restaurante\obj\Debug\net8.0\ref\restaurante.dll
